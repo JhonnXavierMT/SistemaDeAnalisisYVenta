@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Importación XATHEK</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="image/logo1.jpeg">
+  <style>
+    /* Ajustes para que los enlaces no parezcan texto plano */
+    .phase-card-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .phase-card {
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+      border-radius: 8px;
+    }
+
+    .phase-card:hover {
+      background-color: #f8f9fa;
+      border-color: #dee2e6;
+    }
+
+    .active-phase {
+      background-color: #fff4f4;
+      border-left: 4px solid #dc3545;
+    }
+  </style>
+</head>
+
+<body class="text-dark">
+
+  <!-- Header -->
+  <header class="bg-xathek-red text-white py-3 shadow sticky-top no-print">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-end">
+      <!-- BOTÓN PARA MÓVILES: Abre el menú lateral -->
+      <button class="btn btn-outline-light d-md-none mt-0 mt-md-0 " type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu">
+        <i class="fas fa-th-list me-2"></i>Fases
+      </button>
+
+      <div class="d-flex align-items-center gap-3">
+        <i class="fas fa-box-open fs-2 text-xathek-gold"></i>
+        <div>
+          <h1 class="header-title fw-bold mb-0">XATHEK IMPORTS</h1>
+          <p class="small text-white-50 mb-0">Inteligencia de Datos y Comercio Exterior</p>
+        </div>
+      </div>
+      <div class="small fw-semibold bg-white bg-opacity-10 px-3 py-2 rounded d-none d-md-block">
+        <i class="fas fa-microchip me-2 text-xathek-gold"></i>Panel de Control Operativo
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="row g-4">
+
+      <!-- Sidebar con Offcanvas Responsive -->
+      <!-- 'offcanvas-md' hace que sea oculto en móvil y columna fija en escritorio -->
+      <aside class="col-12 col-md-4 col-lg-3 no-print offcanvas-md offcanvas-start" tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
+
+        <div class="offcanvas-header d-md-none border-bottom">
+          <h5 class="offcanvas-title fw-bold" id="sidebarMenuLabel text-uppercase">Navegación</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebarMenu" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body flex-column p-3 p-md-0">
+          <h2 class="fs-6 fw-bold mb-3 text-secondary text-uppercase ls-1 d-none d-md-block">Fases de Operación</h2>
+
+          <div class="d-flex flex-column">
+            <a href="index.html" class="phase-card-link">
+              <div id="btn-phase-1" class="phase-card active-phase p-3 d-flex justify-content-between align-items-center">
+                <div><span class="small fw-bold text-muted d-block text-uppercase">1. Descubrir</span><span class="phase-title">IA & Tendencias</span></div>
+                <i class="fas fa-brain fs-4 opacity-25"></i>
+              </div>
+            </a>
+            <a href="faseBuscar.html" class="phase-card-link">
+              <div id="btn-phase-2" class="phase-card p-3 d-flex justify-content-between align-items-center">
+                <div><span class="small fw-bold text-muted d-block text-uppercase">2. Buscar</span><span class="phase-title">Proveedores</span></div>
+                <i class="fas fa-search fs-4 opacity-25"></i>
+              </div>
+            </a>
+            <a href="faseValidar.html" class="phase-card-link">
+              <div id="btn-phase-3" class="phase-card p-3 d-flex justify-content-between align-items-center">
+                <div><span class="small fw-bold text-muted d-block text-uppercase">3. Validar</span><span class="phase-title">Mercado Social</span></div>
+                <i class="fas fa-thumbs-up fs-4 opacity-25"></i>
+              </div>
+            </a>
+            <a href="faseGestionar.html" class="phase-card-link">
+              <div id="btn-phase-4" class="phase-card p-3 d-flex justify-content-between align-items-center">
+                <div><span class="small fw-bold text-muted d-block text-uppercase">4. Gestionar</span><span class="phase-title">Aduana & Logística</span></div>
+                <i class="fas fa-truck-loading fs-4 opacity-25"></i>
+              </div>
+            </a>
+            <a href="faseVender.html" class="phase-card-link">
+              <div id="btn-phase-5" class="phase-card p-3 d-flex justify-content-between align-items-center">
+                <div><span class="small fw-bold text-muted d-block text-uppercase">5. Vender</span><span class="phase-title">Precios & Ganancia</span></div>
+                <i class="fas fa-cash-register fs-4 opacity-25"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <section class="col-12 col-md-8 col-lg-9">
+        <div class="card p-4 border-0 shadow-sm">
+          <!-- FASE 1: DESCUBRIR -->
+          <div id="content-phase-1" class="phase-content">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">1. IA & Descubrimiento de Tendencias</h2>
+
+            <!-- IA Research Tools -->
+            <div class="mb-4">
+              <h4 class="text-primary h6 fw-bold mb-3 uppercase"><i class="fas fa-robot me-2"></i>Sección IA para Tendencias e Investigación</h4>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-gem fs-2 text-primary mb-2"></i>
+                    <h6 class="mb-1">Google Gemini</h6>
+                    <p class="x-small text-muted mb-2">Acceso a datos de búsqueda de Google en tiempo real.</p>
+                    <a href="https://gemini.google.com/" target="_blank" class="btn btn-sm btn-primary w-100">Abrir Gemini</a>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-bolt fs-2 text-success mb-2"></i>
+                    <h6 class="mb-1">ChatGPT / Perplexity</h6>
+                    <p class="x-small text-muted mb-2">Ideal para análisis de sentimientos y resúmenes de mercado.</p>
+                    <a href="https://www.perplexity.ai/" target="_blank" class="btn btn-sm btn-success w-100">Abrir Perplexity</a>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-search-nodes fs-2 text-info mb-2"></i>
+                    <h6 class="mb-1">You.com</h6>
+                    <p class="x-small text-muted mb-2">Búsqueda avanzada con IA para fuentes técnicas.</p>
+                    <a href="https://you.com/" target="_blank" class="btn btn-sm btn-info text-white w-100">Abrir You.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prompts Library -->
+            <div class="mb-4">
+              <h4 class="text-xathek-red h6 fw-bold mb-3 uppercase"><i class="fas fa-terminal me-2"></i>Biblioteca de Prompts Optimizados</h4>
+              <div class="accordion shadow-sm" id="promptAccordion">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                      🔥 Prompts Estratégicos y Avanzados
+                    </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box">
+                        <strong>🔥 Prompt avanzado:</strong> “Analiza tendencias digitales en Bolivia usando datos de búsqueda, redes sociales y marketplaces, y dame 5 oportunidades de negocio con alta probabilidad de ventas en los próximos 3 meses.”
+                      </div>
+                      <div class="prompt-box">
+                        <strong>🔥 Prompt estratégico:</strong> “Cruza información de comportamiento en redes sociales y búsquedas de Google para identificar qué productos tienen alta demanda y baja competencia en La Paz.”
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                      📌 Prompts de Investigación de Mercado
+                    </button>
+                  </h2>
+                  <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box"><strong>📌 PROMPT 1:</strong> “Actúa como analista de mercado. Analiza tendencias de consumo en [ciudad] para el sector [X] y dame 5 oportunidades de negocio con alta demanda.”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 2:</strong> “Dame 10 ideas de negocio basadas en tendencias actuales de búsqueda en Google relacionadas con [tema].”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 3:</strong> “Simula el comportamiento de clientes en La Paz interesados en [producto] y dime qué factores influyen en su decisión de compra.”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 4:</strong> “Analiza qué tipo de contenido genera más ventas en redes sociales para el nicho [X] y dame ejemplos.”</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                      🚀 Otros Prompts de Optimización
+                    </button>
+                  </h2>
+                  <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box">“Escribe 5 guiones de video cortos para TikTok que resalten el beneficio principal de [producto] para un público de 18-35 años en Santa Cruz.”</div>
+                      <div class="prompt-box">“Genera una lista de objeciones comunes que un cliente boliviano tendría al comprar [producto] en línea y redacta respuestas persuasivas para WhatsApp.”</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Free Tools -->
+            <div class="mb-4">
+              <h4 class="text-success h6 fw-bold mb-3 uppercase"><i class="fas fa-check-circle me-2"></i>Herramientas Gratuitas de Análisis</h4>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-google me-2 text-danger"></i>Google Keyword Planner</h6>
+                    <p class="x-small text-muted">Mira cuántas personas buscan tu producto en Bolivia cada mes.</p>
+                    <a href="https://ads.google.com/home/tools/keyword-planner/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm h-100">
+                    <h6><i class="fas fa-chart-line me-2 text-primary"></i>Google Trends</h6>
+                    <p class="x-small text-muted">Compara la popularidad de productos y estacionalidad en tiempo real.</p>
+                    <a href="https://trends.google.com/trends/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-facebook me-2 text-primary"></i>Meta Ads Library</h6>
+                    <p class="x-small text-muted">Mira los anuncios activos de tu competencia en Facebook e Instagram.</p>
+                    <a href="https://www.facebook.com/ads/library/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-tiktok me-2"></i>TikTok Creative Center</h6>
+                    <p class="x-small text-muted">Herramienta oficial para ver qué productos están vendiendo más mediante anuncios.</p>
+                    <a href="https://ads.tiktok.com/business/creativecenter/pc/en" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6 class="font-bold text-lg mb-2"><i class="fas fa-chart-line mr-2 text-xathek-gold"></i> Exploding Topics</h6>
+                    <p class="x-small text-muted">IA que rastrea internet para encontrar nichos y productos que están creciendo rápidamente.</p>
+                    <a href="https://explodingtopics.com/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

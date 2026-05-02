@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Importación XATHEK</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="image/logo1.jpeg">
+</head>
+
+<body class="text-dark">
+
+  <!-- Header -->
+  <header class="bg-xathek-red text-white py-3 shadow sticky-top no-print">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-3">
+        <i class="fas fa-box-open fs-2 text-xathek-gold"></i>
+        <div>
+          <h1 class="header-title fw-bold mb-0">XATHEK IMPORTS</h1>
+          <p class="small text-white-50 mb-0">Inteligencia de Datos y Comercio Exterior</p>
+        </div>
+      </div>
+      <div class="small fw-semibold bg-white bg-opacity-10 px-3 py-2 rounded mt-2 mt-md-0">
+        <i class="fas fa-microchip me-2 text-xathek-gold"></i>Panel de Control Operativo
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="row g-4">
+      
+      <!-- Sidebar -->
+      <aside class="col-12 col-md-4 col-lg-3 no-print">
+        <h2 class="fs-6 fw-bold mb-3 text-secondary text-uppercase ls-1">Fases de Operación</h2>
+        <div class="d-flex flex-column">
+          <a href="faseDescubrir.html">
+            <div id="btn-phase-1" class="phase-card active-phase p-3 d-flex justify-content-between align-items-center">
+              <div><span class="small fw-bold text-muted d-block">1. DESCUBRIR</span><span class="phase-title">IA & Tendencias</span></div>
+              <i class="fas fa-brain fs-4 opacity-25"></i>
+            </div>
+          </a>
+          <div onclick="showPhase(2)" id="btn-phase-2" class="phase-card p-3 d-flex justify-content-between align-items-center">
+            <div><span class="small fw-bold text-muted d-block">2. BUSCAR</span><span class="phase-title">Proveedores</span></div>
+            <i class="fas fa-search fs-4 opacity-25"></i>
+          </div>
+          <div onclick="showPhase(3)" id="btn-phase-3" class="phase-card p-3 d-flex justify-content-between align-items-center">
+            <div><span class="small fw-bold text-muted d-block">3. VALIDAR</span><span class="phase-title">Mercado Social</span></div>
+            <i class="fas fa-thumbs-up fs-4 opacity-25"></i>
+          </div>
+          <div onclick="showPhase(4)" id="btn-phase-4" class="phase-card p-3 d-flex justify-content-between align-items-center">
+            <div><span class="small fw-bold text-muted d-block">4. GESTIONAR</span><span class="phase-title">Aduana & Logística</span></div>
+            <i class="fas fa-truck-loading fs-4 opacity-25"></i>
+          </div>
+          <div onclick="showPhase(5)" id="btn-phase-5" class="phase-card p-3 d-flex justify-content-between align-items-center">
+            <div><span class="small fw-bold text-muted d-block">5. VENDER</span><span class="phase-title">Precios & Ganancia</span></div>
+            <i class="fas fa-cash-register fs-4 opacity-25"></i>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <section class="col-12 col-md-8 col-lg-9">
+        <div class="bg-white rounded-3 shadow-sm p-4 min-vh-100">
+
+          <!-- FASE 1: DESCUBRIR -->
+          <div id="content-phase-1" class="phase-content">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">1. IA & Descubrimiento de Tendencias</h2>
+
+            <!-- IA Research Tools -->
+            <div class="mb-4">
+              <h4 class="text-primary h6 fw-bold mb-3 uppercase"><i class="fas fa-robot me-2"></i>Sección IA para Tendencias e Investigación</h4>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-gem fs-2 text-primary mb-2"></i>
+                    <h6 class="mb-1">Google Gemini</h6>
+                    <p class="x-small text-muted mb-2">Acceso a datos de búsqueda de Google en tiempo real.</p>
+                    <a href="https://gemini.google.com/" target="_blank" class="btn btn-sm btn-primary w-100">Abrir Gemini</a>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-bolt fs-2 text-success mb-2"></i>
+                    <h6 class="mb-1">ChatGPT / Perplexity</h6>
+                    <p class="x-small text-muted mb-2">Ideal para análisis de sentimientos y resúmenes de mercado.</p>
+                    <a href="https://www.perplexity.ai/" target="_blank" class="btn btn-sm btn-success w-100">Abrir Perplexity</a>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="tool-card p-3 rounded text-center h-100 shadow-sm">
+                    <i class="fas fa-search-nodes fs-2 text-info mb-2"></i>
+                    <h6 class="mb-1">You.com</h6>
+                    <p class="x-small text-muted mb-2">Búsqueda avanzada con IA para fuentes técnicas.</p>
+                    <a href="https://you.com/" target="_blank" class="btn btn-sm btn-info text-white w-100">Abrir You.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prompts Library -->
+            <div class="mb-4">
+              <h4 class="text-xathek-red h6 fw-bold mb-3 uppercase"><i class="fas fa-terminal me-2"></i>Biblioteca de Prompts Optimizados</h4>
+              <div class="accordion shadow-sm" id="promptAccordion">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                      🔥 Prompts Estratégicos y Avanzados
+                    </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box">
+                        <strong>🔥 Prompt avanzado:</strong> “Analiza tendencias digitales en Bolivia usando datos de búsqueda, redes sociales y marketplaces, y dame 5 oportunidades de negocio con alta probabilidad de ventas en los próximos 3 meses.”
+                      </div>
+                      <div class="prompt-box">
+                        <strong>🔥 Prompt estratégico:</strong> “Cruza información de comportamiento en redes sociales y búsquedas de Google para identificar qué productos tienen alta demanda y baja competencia en La Paz.”
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                      📌 Prompts de Investigación de Mercado
+                    </button>
+                  </h2>
+                  <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box"><strong>📌 PROMPT 1:</strong> “Actúa como analista de mercado. Analiza tendencias de consumo en [ciudad] para el sector [X] y dame 5 oportunidades de negocio con alta demanda.”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 2:</strong> “Dame 10 ideas de negocio basadas en tendencias actuales de búsqueda en Google relacionadas con [tema].”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 3:</strong> “Simula el comportamiento de clientes en La Paz interesados en [producto] y dime qué factores influyen en su decisión de compra.”</div>
+                      <div class="prompt-box"><strong>📌 PROMPT 4:</strong> “Analiza qué tipo de contenido genera más ventas en redes sociales para el nicho [X] y dame ejemplos.”</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                      🚀 Otros Prompts de Optimización
+                    </button>
+                  </h2>
+                  <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#promptAccordion">
+                    <div class="accordion-body">
+                      <div class="prompt-box">“Escribe 5 guiones de video cortos para TikTok que resalten el beneficio principal de [producto] para un público de 18-35 años en Santa Cruz.”</div>
+                      <div class="prompt-box">“Genera una lista de objeciones comunes que un cliente boliviano tendría al comprar [producto] en línea y redacta respuestas persuasivas para WhatsApp.”</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Free Tools -->
+            <div class="mb-4">
+              <h4 class="text-success h6 fw-bold mb-3 uppercase"><i class="fas fa-check-circle me-2"></i>Herramientas Gratuitas de Análisis</h4>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-google me-2 text-danger"></i>Google Keyword Planner</h6>
+                    <p class="x-small text-muted">Mira cuántas personas buscan tu producto en Bolivia cada mes.</p>
+                    <a href="https://ads.google.com/home/tools/keyword-planner/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm h-100">
+                    <h6><i class="fas fa-chart-line me-2 text-primary"></i>Google Trends</h6>
+                    <p class="x-small text-muted">Compara la popularidad de productos y estacionalidad en tiempo real.</p>
+                    <a href="https://trends.google.com/trends/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-facebook me-2 text-primary"></i>Meta Ads Library</h6>
+                    <p class="x-small text-muted">Mira los anuncios activos de tu competencia en Facebook e Instagram.</p>
+                    <a href="https://www.facebook.com/ads/library/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6><i class="fab fa-tiktok me-2"></i>TikTok Creative Center</h6>
+                    <p class="x-small text-muted">Herramienta oficial para ver qué productos están vendiendo más mediante anuncios.</p>
+                    <a href="https://ads.tiktok.com/business/creativecenter/pc/en" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="tool-card p-3 rounded shadow-sm">
+                    <h6 class="font-bold text-lg mb-2"><i class="fas fa-chart-line mr-2 text-xathek-gold"></i> Exploding Topics</h6>
+                    <p class="x-small text-muted">IA que rastrea internet para encontrar nichos y productos que están creciendo rápidamente.</p>
+                    <a href="https://explodingtopics.com/" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Acceder</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FASE 2: BUSCAR -->
+          <div id="content-phase-2" class="phase-content d-none">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">2. Búsqueda de Proveedores y Precios</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="tool-card p-3 h-100 rounded border-primary shadow-sm">
+                  <h6 class="text-primary fw-bold"><i class="fas fa-globe-asia me-2"></i>Alibaba (B2B)</h6>
+                  <p class="x-small">Para compras por volumen y contacto directo con fábricas.</p>
+                  <a href="https://www.alibaba.com" target="_blank" class="btn btn-sm btn-primary">Alibaba.com</a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tool-card p-3 h-100 rounded border-info shadow-sm">
+                  <h6 class="text-info fw-bold"><i class="fas fa-shopping-bag me-2"></i>AliExpress (B2C)</h6>
+                  <p class="x-small">Para comprar muestras o unidades individuales de prueba.</p>
+                  <a href="https://www.aliexpress.com" target="_blank" class="btn btn-sm btn-info text-white">AliExpress.com</a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="tool-card p-3 h-100 rounded border-danger shadow-sm">
+                  <h6 class="text-danger fw-bold"><i class="fas fa-shopping-bag me-2"></i>1688.com (Comparación de Precios reales)</h6>
+                  <p class="x-small">Mercado interno chino. Muestra el precio base sin el "margen de exportación".</p>
+                  <a href="https://www.1688.com/" target="_blank" class="btn btn-sm btn-danger text-white">AliExpress.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FASE 3: VALIDAR -->
+          <div id="content-phase-3" class="phase-content d-none">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">3. Validación y Estrategia Social</h2>
+
+            <!-- SMART GENERATOR -->
+            <div id="smart-document" class="card shadow-sm border-info mb-4">
+              <div class="card-header bg-info text-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0 fw-bold small"><i class="fas fa-bullseye me-2"></i>GENERADOR DE DOCUMENTO SMART (Validación)</h5>
+                <button onclick="printSection('smart-document')" class="btn btn-sm btn-light py-0 px-2 no-print"><i class="fas fa-download me-1"></i>Descargar PDF</button>
+              </div>
+              <div class="card-body">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="x-small fw-bold text-uppercase text-muted">Producto / Idea a Validar</label>
+                    <input type="text" class="smart-input border-info border-opacity-25" placeholder="Ej: Importación de Drones DJI Mini 4">
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-2 border-start border-4 border-primary bg-light mb-2">
+                      <label class="x-small fw-bold d-block">SPECIFIC (Específico)</label>
+                      <textarea class="smart-input mt-1" rows="2" placeholder="¿Qué quieres validar exactamente?"></textarea>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-2 border-start border-4 border-success bg-light mb-2">
+                      <label class="x-small fw-bold d-block">MEASURABLE (Medible)</label>
+                      <textarea class="smart-input mt-1" rows="2" placeholder="¿Cuántos leads o ventas esperas?"></textarea>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-2 border-start border-4 border-warning bg-light mb-2">
+                      <label class="x-small fw-bold d-block">ACHIEVABLE (Alcanzable)</label>
+                      <textarea class="smart-input mt-1" rows="2" placeholder="¿Tienes el presupuesto para el test?"></textarea>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-2 border-start border-4 border-danger bg-light mb-2">
+                      <label class="x-small fw-bold d-block">RELEVANT (Relevante)</label>
+                      <textarea class="smart-input mt-1" rows="2" placeholder="¿Por qué es importante este producto ahora?"></textarea>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="p-2 border-start border-4 border-dark bg-light">
+                      <label class="x-small fw-bold d-block">TIME-BOUND (Tiempo)</label>
+                      <input type="text" class="smart-input mt-1" placeholder="¿En cuántos días termina el test?">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h5 class="fw-bold mb-3 h6">Recomendación de Contenido</h5>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="p-3 border rounded bg-white shadow-sm h-100">
+                  <h6 class="text-primary small fw-bold"><i class="fab fa-facebook me-2"></i>FB & Instagram</h6>
+                  <p class="x-small">Fotos reales, carruseles. Formato 1:1. Enfoque en beneficios.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 border rounded bg-white shadow-sm h-100">
+                  <h6 class="text-danger small fw-bold"><i class="fab fa-tiktok me-2"></i>TikTok</h6>
+                  <p class="x-small">Video 9:16. Primeros 3 seg: Gancho. Demostración orgánica.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 border rounded bg-white shadow-sm h-100">
+                  <h6 class="text-success small fw-bold"><i class="fab fa-whatsapp me-2"></i>WhatsApp</h6>
+                  <p class="x-small">Estados y Catálogo. Cierre rápido con mensaje directo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FASE 4: GESTIONAR -->
+          <div id="content-phase-4" class="phase-content d-none">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">4. Aduana, Logística e Inteligencia</h2>
+
+            <!-- Banner Visual Mejorado -->
+            <div class="logistics-banner p-4 mb-4 shadow position-relative">
+              <div class="row align-items-center position-relative" style="z-index: 2;">
+                <div class="col-md-8">
+                  <h3 class="fw-800 mb-1">AUDITORÍA LOGÍSTICA</h3>
+                  <p class="mb-3 opacity-75">Control de manifiestos, aranceles y competencia local.</p>
+                  <div class="d-flex gap-2">
+
+                    <a href="https://fulcomex.com/" target="_blank" class="btn btn-outline-light px-4 rounded-pill">
+                      <i class="fas fa-ship me-2"></i>
+                      Abrir Fulcomex
+                    </a>
+                    <a href="https://www.aduana.gob.bo" target="_blank" class="btn btn-outline-light px-4 rounded-pill">
+                      <i class="fas fa-landmark me-2"></i>Aduana Bolivia
+                    </a>
+                  </div>
+                </div>
+                <div class="col-md-4 d-none d-md-block text-end">
+                  <i class="fas fa-ship fa-5x text-white opacity-25"></i>
+                </div>
+              </div>
+              <i class="fas fa-box-open logistics-icon-bg"></i>
+            </div>
+
+            <!-- Tarjetas de Información -->
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card border-0 bg-light h-100 shadow-sm">
+                  <div class="card-body">
+                    <h6 class="fw-bold text-xathek-red"><i class="fas fa-shield-alt me-2"></i>Cumplimiento y GA</h6>
+                    <p class="x-small text-muted">Verifica siempre el Gravamen Arancelario (GA) de tu partida arancelaria. Recuerda que el IVA de importación es del 14.94% efectivo.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card border-0 bg-light h-100 shadow-sm">
+                  <div class="card-body">
+                    <h6 class="fw-bold text-xathek-red"><i class="fas fa-map-marked-alt me-2"></i>Rutas Críticas</h6>
+                    <p class="x-small text-muted">Arica e Iquique son los puertos principales. Considera tiempos de tránsito terrestre de 3 a 7 días hasta Aduana Interior.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FASE 5: VENDER -->
+          <div id="content-phase-5" class="phase-content d-none">
+            <h2 class="fw-bold mb-4 border-bottom pb-2">5. Calculadoras de Precio XATHEK</h2>
+
+            <!-- CALCULADORA IMPORTACIÓN DIRECTA -->
+            <div class="card mb-4 shadow-sm" id="calc-import-card">
+              <div class="card-header bg-xathek-red text-white d-flex justify-content-between align-items-center">
+                <span class="fw-bold small"><i class="fas fa-ship me-2"></i>CALCULADORA COSTO REAL (Importación Directa)</span>
+                <button onclick="printSection('calc-import-card')" class="btn btn-sm btn-light py-0 px-2 no-print"><i class="fas fa-print"></i></button>
+              </div>
+              <div class="card-body bg-light">
+                <div class="mb-3">
+                  <label class="x-small fw-bold">Producto a Calcular:</label>
+                  <input type="text" id="imp-name" class="calc-input" placeholder="Nombre del producto...">
+                </div>
+                <div class="row g-2 mb-3">
+                  <div class="col-6 col-md-3">
+                    <label class="x-small fw-bold">Precio Unit ($):</label>
+                    <input type="number" id="imp-price" class="calc-input" value="10" oninput="calcImport()">
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <label class="x-small fw-bold">Flete x Unidad ($):</label>
+                    <input type="number" id="imp-freight" class="calc-input" value="2" oninput="calcImport()">
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <label class="x-small fw-bold">G.A. % (Impuesto):</label>
+                    <input type="number" id="imp-ga" class="calc-input" value="10" oninput="calcImport()">
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <label class="x-small fw-bold">Tipo Cambio (Bs):</label>
+                    <input type="number" id="imp-tc" class="calc-input" value="6.96" oninput="calcImport()">
+                  </div>
+                </div>
+                <div class="bg-white p-3 rounded border text-center shadow-sm">
+                  <div class="text-muted x-small uppercase fw-bold">Costo Estimado en Almacén (Bolivia):</div>
+                  <div class="h3 fw-bold text-xathek-red mb-0" id="res-import">Bs. 96.00</div>
+                  <hr class="my-2">
+                  <div class="small text-success fw-bold">P. Venta Sugerido (+50%): <span id="res-pv-import">Bs. 144.00</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CALCULADORA COMPRA LOCAL -->
+            <div class="card shadow-sm border-success" id="calc-local-card">
+              <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+                <span class="fw-bold small"><i class="fas fa-store me-2"></i>CALCULADORA DE REVENTA (Revendedor Local)</span>
+                <button onclick="printSection('calc-local-card')" class="btn btn-sm btn-light py-0 px-2 no-print"><i class="fas fa-print"></i></button>
+              </div>
+              <div class="card-body">
+                <div class="mb-3">
+                  <label class="x-small fw-bold">Producto a Calcular:</label>
+                  <input type="text" id="loc-name" class="calc-input" placeholder="Nombre del producto...">
+                </div>
+                <div class="row g-2 mb-3">
+                  <div class="col-6 col-md-4">
+                    <label class="x-small fw-bold">Precio Compra (Bs):</label>
+                    <input type="number" id="loc-price" class="calc-input" value="100" oninput="calcLocal()">
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <label class="x-small fw-bold">Transporte/Envío (Bs):</label>
+                    <input type="number" id="loc-trans" class="calc-input" value="5" oninput="calcLocal()">
+                  </div>
+                  <div class="col-12 col-md-4">
+                    <label class="x-small fw-bold">Margen de Ganancia (%):</label>
+                    <input type="number" id="loc-margin" class="calc-input" value="30" oninput="calcLocal()">
+                  </div>
+                </div>
+                <div class="bg-light p-3 rounded border border-success border-opacity-25">
+                  <div class="d-flex justify-content-between align-items-end mt-3">
+                    <div>
+                      <span class="x-small text-muted fw-bold">PRECIO DE VENTA FINAL:</span>
+                      <div class="h4 fw-bold text-success mb-0" id="res-local">Bs. 157.14</div>
+                    </div>
+                    <span class="badge bg-success" id="badge-margin">Margen 30%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card shadow-sm border-success mt-4">
+              <div class="p-4 border border-gray-200 rounded-lg hover:border-green-300 transition-colors">
+                <h3 class="font-bold text-lg mb-2"><i class="fas fa-store mr-2 text-xathek-gold"></i> Facebook Marketplace Bolivia (Venta)</h3>
+                <p class="text-sm text-gray-600 mb-2">El canal más rápido de venta directa en el país.</p>
+                <div class="bg-gray-50 p-2 rounded text-sm text-gray-700 border-l-2 border-green-500">
+                  <strong>Instrucción de Venta:</strong> Sube fotos reales del producto en tu almacén en Bolivia (la gente desconfía de fotos que parecen de internet). Pon el precio claro y usa palabras clave como "Entrega Inmediata", "Nuevo en Caja", "Garantía".
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showPhase(n) {
+      document.querySelectorAll('.phase-content').forEach(el => el.classList.add('d-none'));
+      document.querySelectorAll('.phase-card').forEach(el => {
+        el.classList.remove('active-phase');
+        const title = el.querySelector('.phase-title');
+        if (title) title.classList.remove('text-xathek-red');
+      });
+
+      document.getElementById(`content-phase-${n}`).classList.remove('d-none');
+      const active = document.getElementById(`btn-phase-${n}`);
+      active.classList.add('active-phase');
+    }
+
+    function calcImport() {
+      const price = parseFloat(document.getElementById('imp-price').value) || 0;
+      const freight = parseFloat(document.getElementById('imp-freight').value) || 0;
+      const gaPercent = parseFloat(document.getElementById('imp-ga').value) || 0;
+      const tc = parseFloat(document.getElementById('imp-tc').value) || 6.96;
+
+      const cif = price + freight;
+      const ga = cif * (gaPercent / 100);
+      const iva = (cif + ga) * 0.1494;
+      const totalUSD = cif + ga + iva;
+      const totalBS = totalUSD * tc;
+
+      document.getElementById('res-import').innerText = `Bs. ${totalBS.toFixed(2)}`;
+      document.getElementById('res-pv-import').innerText = `Bs. ${(totalBS * 1.5).toFixed(2)}`;
+    }
+
+    function calcLocal() {
+      const price = parseFloat(document.getElementById('loc-price').value) || 0;
+      const trans = parseFloat(document.getElementById('loc-trans').value) || 0;
+      const margin = parseFloat(document.getElementById('loc-margin').value) || 0;
+
+      const totalCosto = price + trans + 5;
+      const factor = 1 - (margin / 100);
+
+      let venta = factor > 0 ? (totalCosto / factor) : totalCosto;
+
+      document.getElementById('res-local').innerText = `Bs. ${venta.toFixed(2)}`;
+      document.getElementById('badge-margin').innerText = `Margen ${margin}%`;
+    }
+
+    function printSection(id) {
+      const el = document.getElementById(id);
+      const originalContent = document.body.innerHTML;
+
+      // Clonamos el nodo para manipularlo sin afectar la vista actual antes de imprimir
+      const clone = el.cloneNode(true);
+
+      // Convertir valores de inputs/textarea a texto estático para el clon de impresión
+      clone.querySelectorAll('input, textarea').forEach(input => {
+        const span = document.createElement('span');
+        span.style.display = 'block';
+        span.style.padding = '5px';
+        span.style.borderBottom = '1px solid #eee';
+        span.style.minHeight = '1.2em';
+        span.innerText = input.value || '(Vacío)';
+        input.parentNode.replaceChild(span, input);
+      });
+
+      document.body.innerHTML = `
+                <div style="padding: 40px; font-family: 'Inter', sans-serif;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #7a1520; padding-bottom: 10px; margin-bottom: 20px;">
+                        <h1 style="color: #7a1520; margin:0;">XATHEK IMPORTS</h1>
+                        <p style="margin:0; font-size: 12px; color: #666;">Documento de Operación Estratégica</p>
+                    </div>
+                    ${clone.outerHTML}
+                    <div style="margin-top: 30px; font-size: 10px; color: #999; text-align: center; border-top: 1px solid #eee; padding-top: 10px;">
+                        Este documento es de uso interno del sistema XATHEK. La información es estimada.
+                    </div>
+                </div>
+            `;
+      window.print();
+      window.location.reload();
+    }
+
+    // Init
+    calcImport();
+    calcLocal();
+  </script>
+</body>
+
+</html>

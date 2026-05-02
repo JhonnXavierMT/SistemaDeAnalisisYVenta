@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f1f5f9;
+}
+a {
+    text-decoration: none;
+    color: #474747;
+}
+:root {
+  --xathek-red: #7a1520;
+  --xathek-gold: #d4af37;
+  --xathek-dark: #1e293b;
+}
+.bg-xathek-red {
+  background-color: var(--xathek-red) !important;
+}
+.text-xathek-red {
+  color: var(--xathek-red) !important;
+}
+.text-xathek-gold {
+  color: var(--xathek-gold) !important;
+}
+.btn-xathek-red {
+  background-color: var(--xathek-red);
+  color: white;
+  border: none;
+}
+.btn-xathek-red:hover {
+  background-color: #5a0f18;
+  color: white;
+}
+.phase-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin-bottom: 0.6rem;
+}
+.phase-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.active-phase {
+  border-left-color: var(--xathek-red);
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.active-phase .phase-title {
+  color: var(--xathek-red) !important;
+  font-weight: 800;
+}
+.tool-card {
+  transition: all 0.2s;
+  border: 1px solid #e2e8f0;
+  background: white;
+}
+.tool-card:hover {
+  border-color: var(--xathek-red);
+  background-color: #fffafb;
+}
+.calc-input,
+.smart-input {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 10px;
+  width: 100%;
+  font-size: 0.9rem;
+}
+.smart-input:focus {
+  border-color: var(--xathek-gold);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+}
+.prompt-box {
+  background-color: #f8fafc;
+  border-left: 4px solid var(--xathek-gold);
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  position: relative;
+}
+.x-small {
+  font-size: 0.75rem;
+}
+/* Estilos de Logística Mejorados */
+.logistics-banner {
+  background: linear-gradient(135deg, var(--xathek-dark) 0%, var(--xathek-red) 100%);
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+.logistics-icon-bg {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  font-size: 8rem;
+  opacity: 0.1;
+  transform: rotate(-15deg);
+}
+@media print {
+  .no-print,
+  header,
+  aside,
+  .btn,
+  .copy-btn,
+  .accordion-button::after {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  .phase-content {
+    display: block !important;
+  }
+  .card {
+    border: 1px solid #000 !important;
+    break-inside: avoid;
+    margin-bottom: 20px;
+  }
+  .d-none {
+    display: block !important;
+  }
+  .accordion-collapse {
+    display: block !important;
+  }
+  .smart-input {
+    border: none !important;
+    padding: 0 !important;
+    font-weight: bold;
+  }
+}
+@media (max-width: 768px) {
+  .header-title {
+    font-size: 1.1rem;
+  }
+  .phase-content {
+    padding: 1.25rem !important;
+  }
+}
